@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+main {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(135, 98, 49);
+    position: relative;
+    
+}
+
+button {
+    padding: 20px 40px;
+    font-size: 24px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(110, 14, 70);
+  
+    cursor: pointer;
+    font-weight: 600;
+    position: relative;
+    z-index: 10;
+}
